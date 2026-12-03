@@ -1,5 +1,7 @@
 # Surf Life Saving Incident Management Application
 
+A digital incident reporting and management application to streamline communication, emergency response and data collection between civilians and surf lifesaving patrollers during beach incidents.
+
 A low-code incident reporting and management application designed to streamline communication between beachgoers and surf lifesaving patrollers during beach rescues and emergencies.
 
 Built using Microsoft Power Apps and Dataverse, the application provides separate civilian and patroller interfaces for reporting incidents, monitoring active emergencies and recording response actions.
